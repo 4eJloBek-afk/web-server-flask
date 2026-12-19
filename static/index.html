@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Простой веб-сервер</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>Простой веб-сервер</h1>
+    <p>Статическая страница раздаётся Flask'ом.</p>
+
+    <div class="buttons">
+        <button onclick="testHello()">GET /api/hello</button>
+        <button onclick="testTime()">GET /api/time</button>
+        <button onclick="testUsers()">GET /api/users</button>
+        <button onclick="testCreateUser()">POST /api/users</button>
+    </div>
+
+    <pre id="output">Здесь будет ответ сервера…</pre>
+
+    <script src="/script.js"></script>
+</body>
+</html>

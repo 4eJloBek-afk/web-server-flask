@@ -1,0 +1,11 @@
+# Кэш Python
+__pycache__/
+*.py[cod]
+
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Файлы Flask
+instance/
